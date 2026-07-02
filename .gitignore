@@ -11,3 +11,16 @@ node_modules/
 dist/
 build/
 
+
+.npm/
+.gitconfig
+.ssh/
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+.next/
+dist/
+build/
+
